@@ -1,0 +1,8 @@
+# OS 생성 파일
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 편집기
+.vscode/
+.idea/
